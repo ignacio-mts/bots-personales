@@ -182,4 +182,6 @@ Toma una idea técnica, arma el proyecto, lo desarrolla y entrega una primera ve
 
 **Dónde guarda:** las ideas de posts y su estado viven en un backlog de Notion.
 
+**Personalidad:** basado en Don Draper, de Mad Men.
+
 Recibe un tema y arma el borrador para cada red: texto, formato e imagen o video si hace falta. Deja todo listo para copiar. No publica solo: publica la persona.
